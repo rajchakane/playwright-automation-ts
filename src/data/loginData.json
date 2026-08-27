@@ -1,0 +1,16 @@
+{
+  "loginSuccess": {
+    "email": "raj+p14nov@tezminds.com",
+    "password": "hello123!Q"
+  },
+  "incorrectPassword": {
+    "email": "raj@tezminds.com",
+    "password": "wrongPassword123!",
+    "expectedError": "Invalid credentials. Please try again with different credentials."
+  },
+  "invalidEmail": {
+    "email": "invalid-email",
+    "password": "somePassword",
+    "expectedError": "Invalid credentials. Please try again with different credentials."
+  }
+}

@@ -1,0 +1,208 @@
+2026-05-28T14:32:44+05:30 [info]: Navigated to Sign in page
+2026-05-28T14:32:44+05:30 [info]: User name Filled
+2026-05-28T14:32:44+05:30 [info]: Password Filled
+2026-05-28T14:32:44+05:30 [info]: Done Button Clicked
+2026-05-28T14:32:46+05:30 [info]: Successfully Login ..!
+2026-05-28T14:35:27+05:30 [info]: ========= Login Test Start
+2026-05-28T14:35:29+05:30 [info]: Navigated to Sign in page
+2026-05-28T14:35:29+05:30 [info]: User name Filled
+2026-05-28T14:35:29+05:30 [info]: Password Filled
+2026-05-28T14:35:30+05:30 [info]: Done Button Clicked
+2026-05-28T14:35:32+05:30 [info]: Successfully Login ..!
+2026-05-28T14:35:32+05:30 [info]: ========= Login Test End
+2026-05-29T12:05:39+05:30 [info]: ========= Login Test Start
+2026-05-29T12:05:42+05:30 [info]: Navigated to Sign in page
+2026-05-29T12:05:42+05:30 [info]: User name Filled
+2026-05-29T12:05:42+05:30 [info]: Password Filled
+2026-06-15T23:32:42+05:30 [info]: ========= Login Test Start
+2026-06-15T23:32:44+05:30 [info]: Navigated to Sign in page
+2026-06-15T23:32:44+05:30 [info]: User name Filled
+2026-06-15T23:32:44+05:30 [info]: Password Filled
+2026-06-16T12:03:50+05:30 [info]: ========= Login Test Start
+2026-06-16T12:03:51+05:30 [info]: Navigated to Sign in page
+2026-06-16T12:03:51+05:30 [info]: User name Filled
+2026-06-16T12:03:52+05:30 [info]: Password Filled
+2026-06-16T12:03:52+05:30 [info]: Done Button Clicked
+2026-06-16T12:03:54+05:30 [info]: Successfully Login ..!
+2026-06-16T12:03:54+05:30 [info]: ========= Login Test End
+2026-06-16T14:23:39+05:30 [info]: ========= Login Test Start
+2026-06-16T14:23:41+05:30 [info]: Navigated to Sign in page
+2026-06-16T14:23:41+05:30 [info]: User name Filled
+2026-06-16T14:23:41+05:30 [info]: Password Filled
+2026-06-16T14:23:41+05:30 [info]: [object Promise]
+2026-06-16T14:23:41+05:30 [info]: Done Button Clicked
+2026-06-16T14:23:56+05:30 [error]: Error in Login: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByRole('link', { name: 'Dashboard', exact: true })
+Expected: visible
+Timeout: 15000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" with timeout 15000ms[22m
+[2m  - waiting for getByRole('link', { name: 'Dashboard', exact: true })[22m
+
+ 2026-07-09T11:47:37+05:30 [info]: ========= Login Test Start
+2026-07-09T11:47:39+05:30 [info]: Navigated to Sign in page
+2026-07-09T11:47:39+05:30 [info]: User name Filled
+2026-07-09T11:47:39+05:30 [info]: Password Filled
+2026-07-09T11:47:39+05:30 [info]: [object Promise]
+2026-07-09T11:47:40+05:30 [info]: Done Button Clicked
+2026-07-09T11:47:55+05:30 [error]: Error in Login: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByRole('link', { name: 'Dashboard', exact: true })
+Expected: visible
+Timeout: 15000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" with timeout 15000ms[22m
+[2m  - waiting for getByRole('link', { name: 'Dashboard', exact: true })[22m
+
+2026-07-09T12:24:55+05:30 [info]: ========= Login Test Start
+2026-07-09T12:24:57+05:30 [info]: Navigated to Sign in page
+2026-07-09T12:24:57+05:30 [info]: User name Filled
+2026-07-09T12:24:57+05:30 [info]: Password Filled
+2026-07-09T12:24:57+05:30 [info]: [object Promise]
+2026-07-09T12:24:57+05:30 [info]: Done Button Clicked
+2026-07-09T12:25:12+05:30 [error]: Error in Login: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByRole('link', { name: 'Dashboard', exact: true })
+Expected: visible
+Timeout: 15000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" with timeout 15000ms[22m
+[2m  - waiting for getByRole('link', { name: 'Dashboard', exact: true })[22m
+
+2026-07-09T12:40:56+05:30 [info]: ========= Login Test Start
+2026-07-09T12:40:58+05:30 [info]: Navigated to Sign in page
+2026-07-09T12:40:58+05:30 [info]: User name Filled
+2026-07-09T12:40:58+05:30 [info]: Password Filled
+2026-07-09T12:40:58+05:30 [info]: [object Promise]
+2026-07-09T12:40:58+05:30 [info]: Done Button Clicked
+2026-07-09T12:41:04+05:30 [error]: Error in Login: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByRole('link', { name: 'Dashboard', exact: true })
+Expected: visible
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" with timeout 15000ms[22m
+[2m  - waiting for getByRole('link', { name: 'Dashboard', exact: true })[22m
+
+2026-07-09T12:43:43+05:30 [info]: ========= Login Test Start
+2026-07-09T12:43:45+05:30 [info]: Navigated to Sign in page
+2026-07-09T12:43:45+05:30 [info]: User name Filled
+2026-07-09T12:43:45+05:30 [info]: Password Filled
+2026-07-09T12:43:45+05:30 [info]: [object Promise]
+2026-07-09T12:43:45+05:30 [info]: Done Button Clicked
+2026-07-09T12:43:54+05:30 [error]: Error in Login: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByRole('link', { name: 'Dashboard', exact: true })
+Expected: visible
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" with timeout 15000ms[22m
+[2m  - waiting for getByRole('link', { name: 'Dashboard', exact: true })[22m
+
+2026-07-09T14:25:08+05:30 [info]: ========= Login Test Start
+2026-07-09T14:25:10+05:30 [info]: Navigated to Sign in page
+2026-07-09T14:25:10+05:30 [info]: User name Filled
+2026-07-09T14:25:10+05:30 [info]: Password Filled
+2026-07-09T14:25:10+05:30 [info]: [object Promise]
+2026-07-09T14:25:10+05:30 [info]: Done Button Clicked
+2026-07-09T14:25:13+05:30 [info]: Successfully Login ..!
+2026-07-09T14:25:13+05:30 [info]: ========= Login Test End
+2026-07-09T14:27:12+05:30 [info]: ========= Login Test Start
+2026-07-09T14:27:12+05:30 [info]: ========= Login Test Start
+2026-07-09T14:27:14+05:30 [info]: Navigated to Sign in page
+2026-07-09T14:27:14+05:30 [info]: User name Filled
+2026-07-09T14:27:14+05:30 [info]: Navigated to Sign in page
+2026-07-09T14:27:14+05:30 [info]: Password Filled
+2026-07-09T14:27:15+05:30 [info]: [object Promise]
+2026-07-09T14:27:15+05:30 [info]: ========= Login Test End
+2026-07-09T14:27:15+05:30 [info]: User name Filled
+2026-07-09T14:27:15+05:30 [info]: Password Filled
+2026-07-09T14:27:15+05:30 [info]: Done Button Clicked
+2026-07-09T14:27:17+05:30 [info]: Successfully Login ..!
+2026-07-09T14:27:17+05:30 [info]: ========= Login Test End
+2026-07-09T14:32:22+05:30 [info]: ========= Login Test Start
+2026-07-09T14:32:24+05:30 [info]: Navigated to Sign in page
+2026-07-09T14:32:24+05:30 [info]: User name Filled
+2026-07-09T14:32:24+05:30 [info]: Password Filled
+2026-07-09T14:32:24+05:30 [info]: [object Promise]
+2026-07-09T14:32:24+05:30 [info]: ========= Login Test End
+2026-07-09T16:09:41+05:30 [info]: ========= Login Test Start
+2026-07-09T16:09:43+05:30 [info]: Navigated to Sign in page
+2026-07-09T16:09:44+05:30 [info]: User name Filled
+2026-07-09T16:09:44+05:30 [info]: Password Filled
+2026-07-09T16:09:44+05:30 [info]: [object Promise]
+2026-07-09T16:09:44+05:30 [info]: ========= Login Test End
+2026-07-09T16:12:10+05:30 [info]: ========= Login Test Start
+2026-07-09T16:12:12+05:30 [info]: Navigated to Sign in page
+2026-07-09T16:12:12+05:30 [info]: User name Filled
+2026-07-09T16:12:12+05:30 [info]: Password Filled
+2026-07-09T16:12:12+05:30 [info]: [object Promise]
+2026-07-09T16:12:12+05:30 [info]: ========= Login Test End
+2026-07-09T18:17:10+05:30 [info]: ========= Login Test Start
+2026-07-09T18:17:11+05:30 [info]: Navigated to Sign in page
+2026-07-09T18:17:12+05:30 [info]: User name Filled
+2026-07-09T18:17:12+05:30 [info]: Password Filled
+2026-07-09T18:17:12+05:30 [info]: [object Promise]
+2026-07-09T18:20:34+05:30 [info]: ========= Login Test Start
+2026-07-09T18:20:37+05:30 [info]: Navigated to Sign in page
+2026-07-09T18:20:37+05:30 [info]: User name Filled
+2026-07-09T18:20:37+05:30 [info]: Password Filled
+2026-07-09T18:31:44+05:30 [info]: ========= Login Test Start
+2026-07-09T18:31:46+05:30 [info]: Navigated to Sign in page
+2026-07-09T18:31:46+05:30 [info]: User name Filled
+2026-07-09T18:31:46+05:30 [info]: Password Filled
+2026-07-09T18:31:46+05:30 [info]: Done Button Clicked
+2026-07-09T18:31:47+05:30 [info]: ========= Login Test End
+2026-07-09T18:32:08+05:30 [info]: ========= Login Test Start
+2026-07-09T18:32:08+05:30 [info]: ========= Login Test Start
+2026-07-09T18:32:10+05:30 [info]: Navigated to Sign in page
+2026-07-09T18:32:10+05:30 [info]: Navigated to Sign in page
+2026-07-09T18:32:10+05:30 [info]: User name Filled
+2026-07-09T18:32:10+05:30 [info]: User name Filled
+2026-07-09T18:32:10+05:30 [info]: Password Filled
+2026-07-09T18:32:10+05:30 [info]: Password Filled
+2026-07-09T18:32:10+05:30 [info]: Done Button Clicked
+2026-07-09T18:32:10+05:30 [info]: Done Button Clicked
+2026-07-09T18:32:10+05:30 [info]: ========= Login Test End
+2026-07-09T18:32:25+05:30 [error]: Error in Login: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByRole('link', { name: 'Dashboard', exact: true })
+Expected: visible
+Timeout: 15000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" with timeout 15000ms[22m
+[2m  - waiting for getByRole('link', { name: 'Dashboard', exact: true })[22m
+
+2026-07-09T20:09:13+05:30 [info]: ========= Login Test Start
+2026-07-09T20:09:13+05:30 [info]: ========= Login Test Start
+2026-07-09T20:09:15+05:30 [info]: Navigated to Sign in page
+2026-07-09T20:09:15+05:30 [info]: User name Filled
+2026-07-09T20:09:15+05:30 [info]: Password Filled
+2026-07-09T20:09:15+05:30 [info]: Navigated to Sign in page
+2026-07-09T20:09:15+05:30 [info]: User name Filled
+2026-07-09T20:09:15+05:30 [info]: Password Filled
+2026-07-09T20:09:15+05:30 [info]: Done Button Clicked
+2026-07-09T20:09:15+05:30 [info]: Done Button Clicked
+2026-07-09T20:09:17+05:30 [info]: Successfully Login ..!
+2026-07-09T20:09:17+05:30 [info]: ========= Login Test End
+2026-07-29T03:58:50+05:30 [info]: ========= Login Test Start
+2026-07-29T03:58:50+05:30 [info]: ========= Login Test Start
+2026-07-29T03:58:52+05:30 [info]: Navigated to Sign in page
+2026-07-29T03:58:52+05:30 [info]: User name Filled
+2026-07-29T03:58:52+05:30 [info]: Password Filled
+2026-07-29T03:58:52+05:30 [info]: Done Button Clicked
+2026-07-29T03:58:52+05:30 [info]: Navigated to Sign in page
+2026-07-29T03:58:52+05:30 [info]: User name Filled
+2026-07-29T03:58:52+05:30 [info]: Password Filled
+2026-07-29T03:58:52+05:30 [info]: Done Button Clicked

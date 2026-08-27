@@ -1,4 +1,5 @@
 import { defineConfig, devices } from '@playwright/test';
+import { debug } from 'console';
 
 
 
@@ -8,15 +9,18 @@ import { defineConfig, devices } from '@playwright/test';
  */
 import * as dotenv from 'dotenv';
 import path from 'path';
-// dotenv.config({ path: path.resolve(__dirname, '.env') });
 
-const envFile = process.env.NODE_ENV ? `.env.${process.env.NODE_ENV}` : '.env';
-
-// console.log(envFile);
-// console.log(process.env);
-dotenv.config({ 
-  path: path.resolve(__dirname, envFile) 
-});
+if(!process.env.NODE_ENV){
+  require('dotenv').config(
+    {path:`${__dirname}//src//config//.env`, 
+    debug:true}
+  );
+} else {
+  require('dotenv').config(
+    {path:`${__dirname}//src//config//.env${process.env.NODE_ENV}`,
+    debug:true}
+    );
+}
 
 /**
  * See https://playwright.dev/docs/test-configuration.
@@ -35,13 +39,10 @@ export default defineConfig({
   reporter: 'html',
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
-    // baseURL: process.env.BASE_URL,
+    baseURL: process.env.BASE_URL,
     /* Base URL to use in actions like `await page.goto('')`. */
-    baseURL: 'https://www.qrcodechimp.com',
-     
-
-
-    /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
+    // baseURL: 
+    //  when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
     screenshot: 'on',
   },
